@@ -12,5 +12,6 @@ Welcome to the VBAmacro wiki!
 
 ### 標準モジュールにSubプロシージャを追加
 ![](https://github.com/moyuchin/VBAmacro/blob/master/images/VB_Add_StandardModule.png)
+
 標準モジュールを追加する。
 [コレ](https://github.com/moyuchin/VBAmacro/blob/master/DeferredDeliveryTime.bas)をコピペする。
